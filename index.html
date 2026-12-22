@@ -198,14 +198,14 @@
     .nav-categories {
       display: flex;
       list-style: none;
-      gap: clamp(0.6rem, 1.3vw, 1.35rem);
+      gap: clamp(0.5rem, 1.05vw, 1.1rem);
       align-items: center;
       white-space: nowrap;
     }
     .nav-item a {
       text-decoration: none;
       color: var(--ink);
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       font-weight: 500;
       padding: 0.35rem 0.15rem;
       transition: color 0.2s;
@@ -569,6 +569,43 @@
     }
 
     /* =================================================================
+       VISION & ACTION PLAN SECTION (חזון ותכנית פעולה)
+       ================================================================= */
+    .action-plan-card {
+      max-width: 960px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule-strong);
+      border-radius: 8px;
+      padding: clamp(2rem, 4vw, 3.25rem);
+      text-align: center;
+      box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
+    }
+    .action-plan-card h2 {
+      margin-bottom: 2rem;
+    }
+    .pdf-embed-wrap {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      min-height: 420px;
+      border: 1px solid var(--rule-strong);
+      border-radius: 8px;
+      overflow: hidden;
+      background: var(--surface-2);
+      margin-bottom: 2rem;
+    }
+    .pdf-embed-frame {
+      width: 100%;
+      height: 100%;
+      border: 0;
+      display: block;
+    }
+    .action-plan-cta {
+      display: flex;
+      justify-content: center;
+    }
+
+    /* =================================================================
        CONTACT SECTION & FORM
        ================================================================= */
     .contact-grid {
@@ -726,7 +763,7 @@
     /* =================================================================
        RESPONSIVE REFINEMENTS
        ================================================================= */
-    @media (max-width: 1120px) {
+    @media (max-width: 1220px) {
       .nav-categories { display: none; }
       .nav-contact-link { display: none; }
       .mobile-menu-btn { display: inline-flex; }
@@ -784,6 +821,9 @@
       }
       section {
         padding: 4rem 0;
+      }
+      .pdf-embed-wrap {
+        display: none;
       }
     }
 
@@ -851,6 +891,7 @@
         <li class="nav-item"><a href="#legacy">מורשת</a></li>
         <li class="nav-item"><a href="#vision">חזון</a></li>
         <li class="nav-item"><a href="#foundation-pillars">אבני יסוד</a></li>
+        <li class="nav-item"><a href="#vision-action-plan">חזון ותכנית פעולה</a></li>
       </ul>
 
       <div class="nav-end-actions">
@@ -882,6 +923,7 @@
       <li class="mobile-menu-item"><a href="#legacy" class="mobile-menu-link">מורשתו של דוד לוי</a></li>
       <li class="mobile-menu-item"><a href="#vision" class="mobile-menu-link">חזון המרכז</a></li>
       <li class="mobile-menu-item"><a href="#foundation-pillars" class="mobile-menu-link">אבני יסוד ופעילות המרכז</a></li>
+      <li class="mobile-menu-item"><a href="#vision-action-plan" class="mobile-menu-link">חזון ותכנית פעולה</a></li>
       <li class="mobile-menu-item"><a href="#tenders-placeholder" class="mobile-menu-link" style="color:var(--accent); font-weight:700;">קול קורא ומכרזים</a></li>
       <li class="mobile-menu-item"><a href="#contact" class="mobile-menu-link">יצירת קשר והערות</a></li>
     </ul>
@@ -1279,9 +1321,34 @@
   </section>
 
   <!-- =================================================================
+       חזון ותכנית פעולה
+       ================================================================= -->
+  <section class="section-bg-white" id="vision-action-plan">
+    <div class="container">
+      <div class="action-plan-card rv">
+        <h2>חזון ותכנית פעולה</h2>
+        <div class="pdf-embed-wrap">
+          <iframe
+            src="vision-action-plan.pdf#toolbar=1&navpanes=0&view=FitH"
+            title="חזון ותכנית פעולה"
+            class="pdf-embed-frame"
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="action-plan-cta">
+          <a href="vision-action-plan.pdf" target="_blank" rel="noopener noreferrer" class="tender-item-highlight" aria-label="פתיחת מסמך חזון ותכנית פעולה (PDF)">
+            <span>חזון ותכנית פעולה</span>
+            <span class="tender-pdf-badge">PDF &darr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
        קול קורא ומכרזים (EXACTLY AS SPECIFIED BY USER)
        ================================================================= -->
-  <section class="section-bg-white" id="tenders-placeholder">
+  <section class="section-bg-alt" id="tenders-placeholder">
     <div class="container">
       <div class="tenders-official-card rv">
         <h2>קול קורא ומכרזים</h2>
@@ -1308,7 +1375,7 @@
   <!-- =================================================================
        הערות, רעיונות והצעות לפעילויות (דוד ראש - 100% VERBATIM)
        ================================================================= -->
-  <section class="section-bg-alt" id="contact">
+  <section class="section-bg-white" id="contact">
     <div class="container">
       <div class="org-header">
         <h2 class="rv">הערות, רעיונות והצעות לפעילויות</h2>
@@ -1421,6 +1488,7 @@
             <li><a href="#legacy">מורשת</a></li>
             <li><a href="#vision">חזון</a></li>
             <li><a href="#foundation-pillars">אבני יסוד</a></li>
+            <li><a href="#vision-action-plan">חזון ותכנית פעולה</a></li>
             <li><a href="#tenders-placeholder">קול קורא ומכרזים</a></li>
             <li><a href="#contact">יצירת קשר והערות</a></li>
           </ul>
