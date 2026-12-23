@@ -159,13 +159,13 @@
     }
     .nav-inner-container {
       width: 100%;
-      max-width: var(--max-w);
+      max-width: 1360px;
       margin-inline: auto;
       padding-inline: clamp(1.25rem, 3vw, 2.5rem);
       display: flex;
       justify-content: space-between;
       align-items: center;
-      gap: clamp(0.75rem, 2vw, 2rem);
+      gap: clamp(0.6rem, 1.4vw, 1.5rem);
     }
     .nav-logo {
       display: flex;
@@ -198,14 +198,14 @@
     .nav-categories {
       display: flex;
       list-style: none;
-      gap: clamp(0.5rem, 1.05vw, 1.1rem);
+      gap: clamp(0.45rem, 0.85vw, 0.9rem);
       align-items: center;
       white-space: nowrap;
     }
     .nav-item a {
       text-decoration: none;
       color: var(--ink);
-      font-size: 0.88rem;
+      font-size: 0.85rem;
       font-weight: 500;
       padding: 0.35rem 0.15rem;
       transition: color 0.2s;
@@ -594,6 +594,10 @@
       background: var(--surface-2);
       margin-bottom: 2rem;
     }
+    .pdf-embed-wrap-portrait {
+      aspect-ratio: auto;
+      height: clamp(560px, 75vh, 780px);
+    }
     .pdf-embed-frame {
       width: 100%;
       height: 100%;
@@ -763,7 +767,7 @@
     /* =================================================================
        RESPONSIVE REFINEMENTS
        ================================================================= */
-    @media (max-width: 1280px) {
+    @media (max-width: 1320px) {
       .nav-categories { display: none; }
       .nav-contact-link { display: none; }
       .mobile-menu-btn { display: inline-flex; }
@@ -892,6 +896,7 @@
         <li class="nav-item"><a href="#vision">חזון</a></li>
         <li class="nav-item"><a href="#foundation-pillars">אבני יסוד</a></li>
         <li class="nav-item"><a href="#vision-action-plan">מצגת חזון ותכנית פעולה</a></li>
+        <li class="nav-item"><a href="#center-law">חוק מרכז דוד לוי</a></li>
       </ul>
 
       <div class="nav-end-actions">
@@ -924,6 +929,7 @@
       <li class="mobile-menu-item"><a href="#vision" class="mobile-menu-link">חזון המרכז</a></li>
       <li class="mobile-menu-item"><a href="#foundation-pillars" class="mobile-menu-link">אבני יסוד ופעילות המרכז</a></li>
       <li class="mobile-menu-item"><a href="#vision-action-plan" class="mobile-menu-link">מצגת חזון ותכנית פעולה</a></li>
+      <li class="mobile-menu-item"><a href="#center-law" class="mobile-menu-link">חוק מרכז דוד לוי</a></li>
       <li class="mobile-menu-item"><a href="#tenders-placeholder" class="mobile-menu-link" style="color:var(--accent); font-weight:700;">קול קורא ומכרזים</a></li>
       <li class="mobile-menu-item"><a href="#contact" class="mobile-menu-link">יצירת קשר והערות</a></li>
     </ul>
@@ -1346,9 +1352,34 @@
   </section>
 
   <!-- =================================================================
+       חוק מרכז דוד לוי
+       ================================================================= -->
+  <section class="section-bg-alt" id="center-law">
+    <div class="container">
+      <div class="action-plan-card rv">
+        <h2>חוק מרכז דוד לוי</h2>
+        <div class="pdf-embed-wrap pdf-embed-wrap-portrait">
+          <iframe
+            src="david-levy-center-law.pdf#toolbar=1&navpanes=0&view=FitH"
+            title="חוק מרכז דוד לוי"
+            class="pdf-embed-frame"
+            loading="lazy">
+          </iframe>
+        </div>
+        <div class="action-plan-cta">
+          <a href="david-levy-center-law.pdf" target="_blank" rel="noopener noreferrer" class="tender-item-highlight" aria-label="פתיחת מסמך חוק מרכז דוד לוי (PDF)">
+            <span>חוק מרכז דוד לוי</span>
+            <span class="tender-pdf-badge">PDF &darr;</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =================================================================
        קול קורא ומכרזים (EXACTLY AS SPECIFIED BY USER)
        ================================================================= -->
-  <section class="section-bg-alt" id="tenders-placeholder">
+  <section class="section-bg-white" id="tenders-placeholder">
     <div class="container">
       <div class="tenders-official-card rv">
         <h2>קול קורא ומכרזים</h2>
@@ -1375,7 +1406,7 @@
   <!-- =================================================================
        הערות, רעיונות והצעות לפעילויות (דוד ראש - 100% VERBATIM)
        ================================================================= -->
-  <section class="section-bg-white" id="contact">
+  <section class="section-bg-alt" id="contact">
     <div class="container">
       <div class="org-header">
         <h2 class="rv">הערות, רעיונות והצעות לפעילויות</h2>
@@ -1489,6 +1520,7 @@
             <li><a href="#vision">חזון</a></li>
             <li><a href="#foundation-pillars">אבני יסוד</a></li>
             <li><a href="#vision-action-plan">מצגת חזון ותכנית פעולה</a></li>
+            <li><a href="#center-law">חוק מרכז דוד לוי</a></li>
             <li><a href="#tenders-placeholder">קול קורא ומכרזים</a></li>
             <li><a href="#contact">יצירת קשר והערות</a></li>
           </ul>
